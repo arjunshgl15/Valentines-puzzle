@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Unlock My Valentine 💌</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <header class="top">
+      <div>
+        <h1 id="title">Unlock My Valentine 💘</h1>
+        <p class="sub" id="subtitle">Three little puzzles. One big question.</p>
+      </div>
+      <div class="badge" id="badge">0 / 3</div>
+    </header>
+
+    <div class="progress" aria-hidden="true"><div class="bar" id="bar"></div></div>
+
+    <!-- SCREEN: Intro -->
+    <section class="screen active" id="intro">
+      <h2>Hi my Princess, my Baby Girl, my Tina-Wina 😌</h2>
+      <p>To unlock the final screen, you’ll need to solve three mini puzzles. No stress. Just vibes.</p>
+      <button class="btn primary" data-next="p1">Start</button>
+      <p class="hint">Tip: If you get stuck, it’ll give you hints.</p>
+    </section>
+
+    <!-- SCREEN: Puzzle 1 -->
+    <section class="screen" id="p1">
+      <h2>Puzzle 1: Date Lock 🔒</h2>
+      <p>Enter the secret date in <strong>MMDD</strong> format.</p>
+
+      <div class="row">
+        <input class="input" id="dateInput" inputmode="numeric" maxlength="4" placeholder="MMDD" />
+        <button class="btn" id="dateCheck">Unlock</button>
+      </div>
+
+      <p class="feedback" id="dateFeedback"></p>
+      <p class="hint" id="dateHint"></p>
+
+      <button class="btn secondary" data-prev="intro">Back</button>
+    </section>
+
+    <!-- SCREEN: Puzzle 2 -->
+    <section class="screen" id="p2">
+      <h2>Puzzle 2: Word Scramble 🧩</h2>
+      <p>Unscramble this word:</p>
+
+      <div class="scramble" id="scrambleText">—</div>
+
+      <div class="row">
+        <input class="input" id="scrambleInput" placeholder="your answer" />
+        <button class="btn" id="scrambleCheck">Check</button>
+      </div>
+
+      <p class="feedback" id="scrambleFeedback"></p>
+      <p class="hint" id="scrambleHint"></p>
+
+      <button class="btn secondary" data-prev="p1">Back</button>
+    </section>
+
+    <!-- SCREEN: Puzzle 3 -->
+    <section class="screen" id="p3">
+      <h2>Puzzle 3: Memory Lane 🎞️</h2>
+      <p>Pick the correct answer:</p>
+
+      <div class="choices" id="choices"></div>
+
+      <p class="feedback" id="choiceFeedback"></p>
+      <p class="hint" id="choiceHint"></p>
+
+      <button class="btn secondary" data-prev="p2">Back</button>
+    </section>
+
+    <!-- SCREEN: Final -->
+    <section class="screen" id="final">
+      <h2>Unlocked ✅</h2>
+      <p>I have one question for you…</p>
+
+      <div class="big">Will you be my Valentine? ❤️</div>
+
+      <div class="actions" id="actions">
+        <button class="btn primary" id="yesBtn">Yes!!!</button>
+        <button class="btn" id="noBtn">No</button>
+      </div>
+
+      <p class="sub" id="finalNote"></p>
+    </section>
+
+    <!-- SCREEN: Success -->
+    <section class="screen" id="success">
+      <h2>YAYYYY 😭❤️</h2>
+      <p>You just made me the happiest person.</p>
+      <p class="sub" id="stamp"></p>
+      <button class="btn primary" id="confettiBtn">Celebrate ✨</button>
+      <button class="btn secondary" data-next="intro" id="restartBtn">Restart</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
